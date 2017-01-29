@@ -1,1 +1,1 @@
-EN-CORE
+~ EN-CORE Knowledge Wiki ~
