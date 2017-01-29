@@ -7,8 +7,10 @@
 
 Log in with Google 를 선택하여 이메일을 등록한 후에 설치화면으로 돌아와서 등록한 이메일 계정으로 로그인을 합니다.
 ![](https://github.com/en-tong/start_guide/blob/master/sourcetree/sourcetree_4.png)
+
 로그인을 하고 난 후에 "계속" 버튼을 클릭합니다.
 ![](https://github.com/en-tong/start_guide/blob/master/sourcetree/sourcetree_6.png)
+
 이후의 과정은 건너 뜁니다.
 ![](https://github.com/en-tong/start_guide/blob/master/sourcetree/sourcetree_7.png)
 
