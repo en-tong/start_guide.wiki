@@ -6,6 +6,7 @@
 * Git 설치 후 GUI 툴인 SourceTree를 설치합니다.<br>
 [[https://www.atlassian.com/software/sourcetree|https://www.atlassian.com/software/sourcetree]]
 
+* [SourceTree 설치가이드]
 
 * Git 기본 가이드 <br>
 [[https://rogerdudler.github.io/git-guide/index.ko.html|https://rogerdudler.github.io/git-guide/index.ko.html]]
