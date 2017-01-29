@@ -8,5 +8,7 @@
 
 * [[SourceTree 설치가이드]]
 
+* [[SourceTree를 이용하여 Commit하기]]
+
 * Git 기본 가이드 <br>
 [[https://rogerdudler.github.io/git-guide/index.ko.html|https://rogerdudler.github.io/git-guide/index.ko.html]]
