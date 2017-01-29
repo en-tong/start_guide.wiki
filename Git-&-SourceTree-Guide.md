@@ -1,5 +1,7 @@
 ## Git 설치 
 
+GitHub 프로젝트의 공동 작업자로 등록하기 위하여 각자의 아이디를 en-tong에 등록하여야 합니다. GitHub에 가입한 아이디와 이메일 정보를 hkwee@en-core.com 계정으로 보내주시기 바랍니다.
+
 * GitHub 사용을 위해 Git를 설치합니다. <br>
 [[https://git-scm.com/downloads|https://git-scm.com/downloads]]
 
